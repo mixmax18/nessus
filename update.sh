@@ -79,7 +79,7 @@ rm -rf all-2.0.tar.gz
 root@232c20321d9a:/nessus# cat update.sh
 #!/bin/bash
 if [ -z "$1" ]; then
-    update_url="https://plugins.nessus.org/v2/nessus.php?f=all-2.0.tar.gz&u=c4889524194306bf45c81e65b21ad8ae&p=fc89a6150c20d13e571a0bfead1742b2"
+    update_url="https://plugins.nessus.org/v2/nessus.php?f=all-2.0.tar.gz&u=0447e92e25aea8f8c5a582163359a687&p=56fddc655ef69f00efa9104fe967cd7a"
 else
     update_url=$1
 fi
